@@ -1,6 +1,6 @@
 # Very Eko Ardiyanto
 
-**SOC Analyst L1 candidate · Blue Team & SIEM · Web application security**
+**Blue Team · SIEM · Web application security**
 
 Mahasiswa Sistem Informasi di Institut Teknologi dan Bisnis Tuban (semester 7, IPK 3.74/4.0).
 Belajar keamanan siber dengan membangun lab sendiri lalu mendokumentasikannya — kini 15 repo,
